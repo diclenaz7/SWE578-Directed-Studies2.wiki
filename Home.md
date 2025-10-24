@@ -2,7 +2,7 @@
 # Use of Knowledge Graphs in Natural Language Processing
 
 ### Repository Overview
-> This repository is dedicated to planning, tracking progress, and documenting research for the topic “Use of Knowledge Graphs in Natural Language Processing”.
+This repository is dedicated to planning, tracking progress, and documenting research for the topic “Use of Knowledge Graphs in Natural Language Processing”.
 
 It serves as a central space to organize:
 * Study materials and references

@@ -1,7 +1,7 @@
 ## Weekly Work Plan
 
 ### Week 1 (20 - 26 Oct)
-** 24 Oct - Submit Work Plan Timetable**
+**24 Oct - Submit Work Plan Timetable**
 * What is Knowledge Graph? 
 
 ### Week 2 (27 Oct - 2 Nov)
@@ -14,7 +14,7 @@
 * Research using Resources from the Stanford lecture series
 
 ### Week 5 (17 - 23 Nov)
-** 21 Nov - Progress Report**
+**21 Nov - Progress Report**
 
 ### Week 6 (24 - 30 Nov)
 * Advanced Hands-on Practice with KGTK Toolkit
@@ -32,4 +32,4 @@
 * Preparing Deliverables (Applied Projects/Demos)
 
 ### Week 10 (22 - 28 Dec)
-** 28 Dec - Final Project **
+**28 Dec - Final Project**

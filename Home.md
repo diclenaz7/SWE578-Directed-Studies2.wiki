@@ -13,5 +13,5 @@ Reflections, reports, and final outcomes
 All research activities and developments carried out during the term are systematically recorded here.
 
 Content:
-> [Work Plan Timetable](https://github.com/diclenaz7/SWE578-Directed-Studies2/wiki/Work-Plan-Timetable)
-> [What is Knowledge Graph?](https://github.com/diclenaz7/SWE578-Directed-Studies2/wiki/What-is-Knowledge-Graph%3F)
+> * [Work Plan Timetable](https://github.com/diclenaz7/SWE578-Directed-Studies2/wiki/Work-Plan-Timetable)
+> * [What is Knowledge Graph?](https://github.com/diclenaz7/SWE578-Directed-Studies2/wiki/What-is-Knowledge-Graph%3F)

@@ -1,9 +1,9 @@
-https://web.stanford.edu/class/cs224w/slides/15-KGFoundationModels.pdf
-https://arxiv.org/pdf/1902.10197
-https://www.ibm.com/think/topics/knowledge-graph
-https://web.stanford.edu/class/cs224w/slides/10-kg.pdf
-https://papers.nips.cc/paper/2013/file/1cecc7a77928ca8133fa24680a88d2f9-Paper.pdf
-https://linyankai.github.io/publications/aaai2015_transr.pdf
-https://arxiv.org/pdf/1412.6575
-https://arxiv.org/pdf/1606.06357
-https://link.springer.com/article/10.1007/s10462-023-10465-9
+- [KG Foundation Models – Stanford CS224W](https://web.stanford.edu/class/cs224w/slides/15-KGFoundationModels.pdf)
+- [TransE Paper (Arxiv 2019)](https://arxiv.org/pdf/1902.10197)
+- [IBM – What is a Knowledge Graph?](https://www.ibm.com/think/topics/knowledge-graph)
+- [Stanford CS224W – Knowledge Graphs Lecture](https://web.stanford.edu/class/cs224w/slides/10-kg.pdf)
+- [Neural Tensor Network (Socher et al., NIPS 2013)](https://papers.nips.cc/paper/2013/file/1cecc7a77928ca8133fa24680a88d2f9-Paper.pdf)
+- [TransR Paper (Lin et al., 2015)](https://linyankai.github.io/publications/aaai2015_transr.pdf)
+- [RESCAL / Factorization Paper](https://arxiv.org/pdf/1412.6575)
+- [R-GCN Paper (Schlichtkrull et al., 2016)](https://arxiv.org/pdf/1606.06357)
+- [Knowledge Graph Embedding Survey (Springer 2023)](https://link.springer.com/article/10.1007/s10462-023-10465-9)

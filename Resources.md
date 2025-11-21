@@ -1,0 +1,9 @@
+https://web.stanford.edu/class/cs224w/slides/15-KGFoundationModels.pdf
+https://arxiv.org/pdf/1902.10197
+https://www.ibm.com/think/topics/knowledge-graph
+https://web.stanford.edu/class/cs224w/slides/10-kg.pdf
+https://papers.nips.cc/paper/2013/file/1cecc7a77928ca8133fa24680a88d2f9-Paper.pdf
+https://linyankai.github.io/publications/aaai2015_transr.pdf
+https://arxiv.org/pdf/1412.6575
+https://arxiv.org/pdf/1606.06357
+https://link.springer.com/article/10.1007/s10462-023-10465-9
